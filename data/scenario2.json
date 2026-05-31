@@ -1,0 +1,16 @@
+{
+  "name": "Scenario 2 - Conflict-free Bengaluru to Chennai",
+  "battery_range": 260,
+  "charging_time": 20,
+  "weights": {"individual": 1.2, "operator": 1.0, "overall": 1.0},
+  "route": [
+    {"name": "Hosur", "chargers": 2, "distance_from_start": 40},
+    {"name": "Krishnagiri", "chargers": 2, "distance_from_start": 95},
+    {"name": "Vellore", "chargers": 2, "distance_from_start": 215},
+    {"name": "Chennai", "chargers": 4, "distance_from_start": 350}
+  ],
+  "buses": [
+    {"bus_id": "bus-BC-01", "operator": "KPN", "direction": "Bengaluru_to_Chennai", "departure_time": "18:30"},
+    {"bus_id": "bus-BC-02", "operator": "Orange", "direction": "Bengaluru_to_Chennai", "departure_time": "18:38"}
+  ]
+}

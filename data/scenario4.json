@@ -1,0 +1,21 @@
+{
+  "name": "Scenario 4 - Bengaluru to Pune queue pressure",
+  "battery_range": 260,
+  "charging_time": 35,
+  "weights": {"individual": 1.0, "operator": 1.0, "overall": 1.5},
+  "route": [
+    {"name": "Tumakuru", "chargers": 2, "distance_from_start": 70},
+    {"name": "Chitradurga", "chargers": 1, "distance_from_start": 200},
+    {"name": "Hubballi", "chargers": 1, "distance_from_start": 410},
+    {"name": "Belagavi", "chargers": 1, "distance_from_start": 510},
+    {"name": "Kolhapur", "chargers": 1, "distance_from_start": 620},
+    {"name": "Pune", "chargers": 3, "distance_from_start": 840}
+  ],
+  "buses": [
+    {"bus_id": "bus-BP-01", "operator": "VRL", "direction": "Bengaluru_to_Pune", "departure_time": "17:45"},
+    {"bus_id": "bus-BP-02", "operator": "SRS", "direction": "Bengaluru_to_Pune", "departure_time": "17:50"},
+    {"bus_id": "bus-BP-03", "operator": "KSRTC", "direction": "Bengaluru_to_Pune", "departure_time": "17:55"},
+    {"bus_id": "bus-BP-04", "operator": "Orange", "direction": "Bengaluru_to_Pune", "departure_time": "18:00"},
+    {"bus_id": "bus-BP-05", "operator": "KPN", "direction": "Bengaluru_to_Pune", "departure_time": "18:05"}
+  ]
+}

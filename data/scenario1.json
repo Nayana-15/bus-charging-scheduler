@@ -1,0 +1,15 @@
+{
+  "name": "Scenario 1 - Basic Bengaluru to Kochi",
+  "battery_range": 250,
+  "charging_time": 25,
+  "weights": {"individual": 1.0, "operator": 1.0, "overall": 1.0},
+  "route": [
+    {"name": "Hosur", "chargers": 1, "distance_from_start": 40},
+    {"name": "Salem", "chargers": 2, "distance_from_start": 200},
+    {"name": "Coimbatore", "chargers": 2, "distance_from_start": 365},
+    {"name": "Kochi", "chargers": 3, "distance_from_start": 545}
+  ],
+  "buses": [
+    {"bus_id": "bus-BK-01", "operator": "KPN", "direction": "Bengaluru_to_Kochi", "departure_time": "19:00"}
+  ]
+}
